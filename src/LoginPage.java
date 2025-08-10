@@ -303,9 +303,8 @@ public class LoginPage extends JFrame {
                 try {
                     if (get()) {
                         showStyledMessage("Login Successful! Welcome back.", "Success", JOptionPane.INFORMATION_MESSAGE);
-                        // TODO: Open Dashboard here
-                        // dispose();
-                        // new Dashboard();
+                        dispose(); // Close login window
+                        new InventoryDashboard(); // Open the dashboard
                     } else {
                         showStyledMessage("Invalid username or password", "Error", JOptionPane.ERROR_MESSAGE);
                         passwordField.setText("");
